@@ -1,5 +1,5 @@
 {
-  "updated": "2026-09-09",
+  "updated": "2026-12-18",
   "currency": "€",
   "categories": [
     {
@@ -103,11 +103,11 @@
       "items": [
         {
           "name": { "es": "Alas de pollo", "en": "Chicken wings", "de": "Hähnchenflügel" },
-          "price": { "es": "6,80", "en": "6.80", "de": "6,80" }
+          "price": { "es": "9,50", "en": "9.50", "de": "9,50" }
         },
         {
           "name": { "es": "Pollo Kentucky", "en": "Kentucky style chicken", "de": "Hähnchen nach Kentucky-Art" },
-          "price": { "es": "6,80", "en": "6.80", "de": "6,80" }
+          "price": { "es": "9,50", "en": "9.50", "de": "9,50" }
         },
         {
           "name": { "es": "Jamón serrano", "en": "Serrano ham", "de": "Serrano-Schinken" },
